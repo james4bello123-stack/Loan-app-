@@ -1,0 +1,6 @@
+git init
+git add .
+git commit -m "Loan app with OPay integration"
+git branch -M main
+git remote add origin https://github.com/YOUR_USERNAME/loan-app-opay.git
+git push -u origin main
